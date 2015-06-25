@@ -147,3 +147,98 @@ page_number: 10 // 페이지 번호
     }
 }
 ```
+
+## 검색 - 브랜드, 카테고리 선택
+* request
+```javascript
+$.ajax({
+...
+keyword: '유럽',
+line_number: 10, // 한번에 뿌려지는 아이템 갯수
+page_number: 10 // 페이지 번호,
+SubID: 'A1313', // 카테고리 선택시
+brand: 'create' // 브랜드 선택시 
+});
+```
+* response
+```json
+{
+    "msg": "ok",
+    "response": {
+        "total": "5",
+        "list": [
+            {
+                "id": "141046",
+                "company_id": "admin",
+                "sell_num": "76",
+                "sub_id_key": "A1313B1325C1343",
+                "milage_price": "1.00",
+                "discount_milige": "0.00",
+                "corner_case": "IL",
+                "name": "스텐실본 북유럽심볼1",
+                "item_price": "4200.00",
+                "grade_sale_check": "",
+                "product": "페인트인포",
+                "s_img": "Shop/Itemimages/100_1387512720650.jpg",
+                "m_img": "Shop/Itemimages/200_1387512720677.jpg",
+                "b_img": "Shop/Itemimages/400_1387512720198.jpg",
+                "newimage_check": "N",
+                "hitimage_check": "Y",
+                "saleimage_check": "N",
+                "formimage_check": "N",
+                "price": "4200.00",
+                "delivery_free_check": "N",
+                "newimg_edate": "0000-00-00",
+                "sale_price": "0.00",
+                "giftimage_check": "N",
+                "percent_check": "N",
+                "discount_check": "N",
+                "discount_percent": "0",
+                "discount_start": "2004031618",
+                "discount_end": "2004031618",
+                "cpid": "admin",
+                "stock": "16777215",
+                "mcid": "320",
+                "shop_name": "페인트인포",
+                "relevance": "1"
+            },
+            {
+                "id": "141047",
+                "company_id": "admin",
+                "sell_num": "41",
+                "sub_id_key": "A1313B1325C1343",
+                "milage_price": "1.00",
+                "discount_milige": "0.00",
+                "corner_case": "IL",
+                "name": "스텐실본 북유럽심볼2",
+                "item_price": "4200.00",
+                "grade_sale_check": "",
+                "product": "페인트인포",
+                "s_img": "Shop/Itemimages/100_1387512793281.jpg",
+                "m_img": "Shop/Itemimages/200_1387512793594.jpg",
+                "b_img": "Shop/Itemimages/400_1387512793177.jpg",
+                "newimage_check": "Y",
+                "hitimage_check": "N",
+                "saleimage_check": "N",
+                "formimage_check": "N",
+                "price": "4200.00",
+                "delivery_free_check": "N",
+                "newimg_edate": "2014-02-23",
+                "sale_price": "0.00",
+                "giftimage_check": "N",
+                "percent_check": "N",
+                "discount_check": "N",
+                "discount_percent": "0",
+                "discount_start": "2004031618",
+                "discount_end": "2004031618",
+                "cpid": "admin",
+                "stock": "16777215",
+                "mcid": "320",
+                "shop_name": "페인트인포",
+                "relevance": "1"
+            }
+......중략......
+        ]
+    }
+}
+```
