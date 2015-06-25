@@ -14,79 +14,80 @@ page_number: 10 // 페이지 번호
 {
     "msg": "ok",
     "response": {
-        "total": "74518",
+        "total": "2300",
         "list": [
             {
-                "id": "133016",
-                "company_id": "admin",
-                "sell_num": "1072",
-                "sub_id_key": "A1764B1767C1788",
+                "id": "171027",
+                "company_id": "nordicwinter",
+                "sell_num": "1",
+                "sub_id_key": "A1316B1905C3947D3969",
                 "milage_price": "1.00",
-                "discount_milige": "0.00",
+                "discount_milige": "1.00",
                 "corner_case": "IL",
-                "name": "DAC-고급경첩_엔틱",
-                "item_price": "800.00",
+                "name": "디아 북유럽패브릭수건 2종",
+                "item_price": "12900.00",
                 "grade_sale_check": "",
-                "product": "페인트인포",
-                "s_img": "Shop/Itemimages/100_1380272748523.jpg",
-                "m_img": "Shop/Itemimages/200_1380272748707.jpg",
-                "b_img": "Shop/Itemimages/400_1380272738600.jpg",
+                "product": "은후네집",
+                "s_img": "Shop/Mimimg/451_no/item/nordicwinter20150527-27_thum_74163.jpg",
+                "m_img": "Shop/Mimimg/451_no/item/nordicwinter20150527-27_thum_30089.jpg",
+                "b_img": "Shop/Mimimg/451_no/item/nordicwinter20150527-27_thum_62001.jpg",
                 "newimage_check": "Y",
-                "hitimage_check": "N",
-                "saleimage_check": "N",
+                "hitimage_check": "",
+                "saleimage_check": "",
                 "formimage_check": "N",
-                "price": "800.00",
+                "price": "12900.00",
                 "delivery_free_check": "N",
-                "newimg_edate": "2013-07-31",
+                "newimg_edate": "2015-06-27",
                 "sale_price": "0.00",
                 "giftimage_check": "N",
-                "percent_check": "N",
-                "discount_check": "N",
-                "discount_percent": "0",
-                "discount_start": "2010032618",
-                "discount_end": "2010032618",
-                "cpid": "admin",
+                "percent_check": "Y",
+                "discount_check": "Y",
+                "discount_percent": "35",
+                "discount_start": "2015062000",
+                "discount_end": "2015072024",
+                "cpid": "nordicwinter",
                 "stock": "16777215",
-                "mcid": "320",
-                "shop_name": "페인트인포",
+                "mcid": "451",
+                "shop_name": "북유럽의겨울",
                 "relevance": "1"
             },
+             ......중략.......
+        ],
+        "cate_list": [
             {
-                "id": "136019",
-                "company_id": "adminCutitem",
-                "sell_num": "667",
-                "sub_id_key": "A1355B1357C2565",
-                "milage_price": "1.00",
-                "discount_milige": "0.00",
-                "corner_case": "IL",
-                "name": "원목문짝만들기 완제품 - 프로방스풍 문짝(18T)",
-                "item_price": "450.00",
-                "grade_sale_check": "",
-                "product": "페인트인포",
-                "s_img": "Shop/Mimimg/390_ad/item/185_pro.jpg",
-                "m_img": "Shop/Mimimg/390_ad/item/185_pro_1389328161252.jpg",
-                "b_img": "Shop/Itemimages/20130912151349947_thum_350.jpg",
-                "newimage_check": "Y",
-                "hitimage_check": "Y",
-                "saleimage_check": "N",
-                "formimage_check": "N",
-                "price": "450.00",
-                "delivery_free_check": "N",
-                "newimg_edate": "2013-10-12",
-                "sale_price": "0.00",
-                "giftimage_check": "N",
-                "percent_check": "N",
-                "discount_check": "N",
-                "discount_percent": "0",
-                "discount_start": "2004022313",
-                "discount_end": "2004022313",
-                "cpid": "adminCutitem",
-                "stock": "16777215",
-                "mcid": "390",
-                "shop_name": "페인트인포컷팅",
-                "relevance": "1"
+                "sub_id_key": "A1315B1414C2478",
+                "cnt": "3",
+                "cname": "뮤럴벽지"
+            },
+            {
+                "sub_id_key": "A1314B1579C3894D3907",
+                "cnt": "26",
+                "cname": "시트지/필름지"
+            },
+            {
+                "sub_id_key": "A1314B1584C2105",
+                "cnt": "6",
+                "cname": "리폼스티커"
             }
-...중략...
+            .....중략......
+        ],
+        "brand_list": [
+            {
+                "id": "create",
+                "cnt": "2",
+                "name": "Create50"
+            },
+            {
+                "id": "admin",
+                "cnt": "94",
+                "name": "페인트인포"
+            },
+            {
+                "id": "bisco00",
+                "cnt": "2",
+                "name": "비스코"
+            }
+            ..... 중략 .........
         ]
     }
 }
@@ -145,7 +146,31 @@ page_number: 10 // 페이지 번호
                 "shop_name": "페인트인포",
                 "status_price1": "50000.00"
             }
-...중략....
+            ....중략....
+        ],
+        "cate_list": [
+            {
+                "sub_id_key": "A1316B1470C1472",
+                "cnt": "1",
+                "cname": "패브릭원단"
+            },
+            {
+                "sub_id_key": "A1316B1905C3947D3950",
+                "cnt": "2",
+                "cname": "홈패션"
+            }
+        ],
+        "brand_list": [
+            {
+                "id": "admin",
+                "cnt": "1",
+                "name": "페인트인포"
+            },
+            {
+                "id": "haveon",
+                "cnt": "2",
+                "name": "이즈워즈"
+            }
         ]
     }
 }
@@ -204,43 +229,24 @@ brand: 'create' // 브랜드 선택시
                 "mcid": "320",
                 "shop_name": "페인트인포",
                 "relevance": "1"
-            },
-            {
-                "id": "141047",
-                "company_id": "admin",
-                "sell_num": "41",
-                "sub_id_key": "A1313B1325C1343",
-                "milage_price": "1.00",
-                "discount_milige": "0.00",
-                "corner_case": "IL",
-                "name": "스텐실본 북유럽심볼2",
-                "item_price": "4200.00",
-                "grade_sale_check": "",
-                "product": "페인트인포",
-                "s_img": "Shop/Itemimages/100_1387512793281.jpg",
-                "m_img": "Shop/Itemimages/200_1387512793594.jpg",
-                "b_img": "Shop/Itemimages/400_1387512793177.jpg",
-                "newimage_check": "Y",
-                "hitimage_check": "N",
-                "saleimage_check": "N",
-                "formimage_check": "N",
-                "price": "4200.00",
-                "delivery_free_check": "N",
-                "newimg_edate": "2014-02-23",
-                "sale_price": "0.00",
-                "giftimage_check": "N",
-                "percent_check": "N",
-                "discount_check": "N",
-                "discount_percent": "0",
-                "discount_start": "2004031618",
-                "discount_end": "2004031618",
-                "cpid": "admin",
-                "stock": "16777215",
-                "mcid": "320",
-                "shop_name": "페인트인포",
-                "relevance": "1"
             }
-......중략......
+            ......중략.......
+        ],
+        "cate_list": [
+            {
+                "sub_id_key": "A1315B1414C2478",
+                "cnt": "3",
+                "cname": "뮤럴벽지"
+            }
+            ...... 중략 .....
+        ],
+        "brand_list": [
+            {
+                "id": "create",
+                "cnt": "2",
+                "name": "Create50"
+            }
+            .....중략....
         ]
     }
 }
