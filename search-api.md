@@ -1,3 +1,6 @@
+### URL
+http://www.paintinfo.co.kr/ishop/infoEtc/renew/server/search/search.php
+
 ### 제품 이름 검색
 
 * request(문자형식)
