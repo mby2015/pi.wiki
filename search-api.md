@@ -1,3 +1,5 @@
+### 제품 이름 검색
+
 * request(문자형식)
 ```javascript
 $.ajax({
@@ -90,6 +92,7 @@ page_number: 10 // 페이지 번호
 }
 ```
 
+### 제품 번호 검색
 * request(숫자형식) -> 제품번호 결과페이지 출력해야함
 ```javascript
 $.ajax({
