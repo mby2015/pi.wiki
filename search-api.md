@@ -209,7 +209,7 @@ $.ajax({
 ...
 keyword: '유럽',
 line_number: 10, // 한번에 뿌려지는 아이템 갯수
-page_number: 10 // 페이지 번호,
+page_number: 1 // 페이지 번호,
 SubID: 'A1313', // 카테고리 선택시
 brand: 'create' // 브랜드 선택시 
 });
