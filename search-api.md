@@ -3,7 +3,6 @@ http://www.paintinfo.co.kr/ishop/infoEtc/renew/server/search/search.php
 
 ### 검색결과 없을때
 ```javascript
-```javascript
 $.ajax({
 ...
 keyword: '오스트랄로피테쿠스',
