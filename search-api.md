@@ -1,6 +1,29 @@
 ### URL
 http://www.paintinfo.co.kr/ishop/infoEtc/renew/server/search/search.php
 
+### 검색결과 없을때
+```javascript
+```javascript
+$.ajax({
+...
+keyword: '오스트랄로피테쿠스',
+line_number: 10, // 한번에 뿌려지는 아이템 갯수
+page_number: 10 // 페이지 번호
+});
+```
+
+```json
+{
+    "msg": "ok",
+    "response": {
+        "total": "0",
+        "list": [],
+        "cate_list": [],
+        "brand_list": []
+    }
+}
+```
+
 ### 제품 이름 검색
 
 * request(문자형식)
