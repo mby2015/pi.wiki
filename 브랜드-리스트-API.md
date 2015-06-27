@@ -1,4 +1,9 @@
 ### 브랜드 리스트 
+
+* url 
+
+http://www.paintinfo.co.kr/ishop/infoEtc/renew/server/list/brand.php
+
 * request
 ```javascript
 $.ajax({
