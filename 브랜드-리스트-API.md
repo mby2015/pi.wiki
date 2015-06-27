@@ -49,6 +49,7 @@ $.ajax({
 
 ### 브랜드 검색 결과 없을경우
 * request
+```javascript
 $.ajax({
    keyword: "오스트랄로피테쿠스",
    page_number: 1,
