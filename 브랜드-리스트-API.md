@@ -9,7 +9,8 @@ http://www.paintinfo.co.kr/ishop/infoEtc/renew/server/list/brand.php
 $.ajax({
    keyword: "브랜드",
    page_number: 1,
-   list_number: 10
+   list_number: 10,
+   type: "new_brand" | "new_arrival" | "hot_click"
 });
 ```
 
@@ -58,7 +59,8 @@ $.ajax({
 $.ajax({
    keyword: "오스트랄로피테쿠스",
    page_number: 1,
-   list_number: 10
+   list_number: 10,
+   type: "new_brand" | "new_arrival" | "hot_click"
 });
 ```
 
