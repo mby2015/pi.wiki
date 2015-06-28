@@ -1,6 +1,18 @@
 ### URL
 http://www.paintinfo.co.kr/ishop/infoEtc/renew/server/search/search.php
 
+
+### 정렬타입 추가
+```
+$.ajax({
+...
+keyword: '오스트랄로피테쿠스',
+line_number: 10, // 한번에 뿌려지는 아이템 갯수
+page_number: 10, // 페이지 번호
+sort_type: 'best | new_arrival | hot | high_price | low_price | sale | newest '//중 택1
+});
+
+```
 ### 검색결과 없을때
 ```javascript
 $.ajax({
